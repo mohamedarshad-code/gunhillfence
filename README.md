@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gun Hill Fence Co.
 
-## Getting Started
+A modern, responsive, high-performance website for **Gun Hill Fence Co.**, the premier fence contractor serving the Tri-State area (Bronx, Brooklyn, Manhattan, Queens, & Westchester County) since 1959.
 
-First, run the development server:
+## 🚀 Overview
+
+This repository contains the front-end codebase for the Gun Hill Fence Co. website. It was completely overhauled focusing on a premium user experience, integrating an elegant design heavily utilizing modern web development standards.
+
+### Features
+
+- **Modern & Responsive Design**: Seamlessly adapts from mobile devices to large desktop monitors.
+- **Dynamic UI Components**: Includes sticky navigation with a dedicated responsive mobile drawer, and interactive hover effects.
+- **Optimized Performance**: Built on top of Next.js App Router providing lightning-fast static generation and server-side rendering advantages.
+- **Custom Theming**: Features a tailor-made color palette (Orange, Olive Green, Sage) matching the refined corporate identity.
+- **SEO Ready**: Semantic HTML execution and optimized metadata for search engines.
+
+---
+
+## 🛠️ Technologies Used
+
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **UI Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+
+---
+
+## 📁 Project Structure
+
+- `app/` - The core Next.js App Router containing pages and global layouts.
+  - `page.tsx` - Main landing page (Hero, Reviews, Services Teasers, Process).
+  - `about/` - About Us page.
+  - `services/` - Services & Materials catalog.
+  - `contact/` - Contact details and Lead Generation form.
+  - `globals.css` - Global CSS variables & Tailwind configurations.
+- `components/` - Reusable React components.
+  - `Navbar.tsx` - The responsive header and navigation menu.
+  - `Footer.tsx` - The global footer.
+- `public/` - Static assets, images, and SVG icons.
+
+---
+
+## 🏗️ Getting Started
+
+To run this project locally, follow these steps:
+
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mohamedarshad-code/gunhillfence.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd gunhillfence
+   ```
+
+3. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the Development Server
+
+Start the local development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Building for Production
 
-## Learn More
+To create an optimized production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To test the production build locally:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📝 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Copyright © Gun Hill Fence Co Inc. All rights reserved.
